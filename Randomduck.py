@@ -34,6 +34,8 @@ class DuckApp:
         self.root.configure(bg=BG)
         self.root.resizable(False, False)
         self.root.geometry("480x620")
+        icon = tk.PhotoImage(file="duck-icon.png")  # Make sure to have a duck_icon.png in the same directory
+        self.root.iconphoto(True, icon)
 
         self._current_photo = None
         self._build_ui()
